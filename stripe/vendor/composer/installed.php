@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'wpsimplepay/wp-simple-pay-pro-3',
-        'pretty_version' => 'dev-release/4.17.7',
-        'version' => 'dev-release/4.17.7',
-        'reference' => '6c408622b0d3078d8ac948b4306d5278245fe906',
+        'pretty_version' => 'dev-release/4.17.8',
+        'version' => 'dev-release/4.17.8',
+        'reference' => 'bec4d60ef5c6e6317ce15170984c0a39a5852ca1',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -110,9 +110,9 @@
             'dev_requirement' => false,
         ),
         'wpsimplepay/wp-simple-pay-pro-3' => array(
-            'pretty_version' => 'dev-release/4.17.7',
-            'version' => 'dev-release/4.17.7',
-            'reference' => '6c408622b0d3078d8ac948b4306d5278245fe906',
+            'pretty_version' => 'dev-release/4.17.8',
+            'version' => 'dev-release/4.17.8',
+            'reference' => 'bec4d60ef5c6e6317ce15170984c0a39a5852ca1',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
