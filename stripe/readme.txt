@@ -3,7 +3,7 @@ Contributors: wpsimplepay, am, benjaminprojas, smub
 Tags: stripe, stripe checkout, stripe payments, credit card payments, stripe gateway
 Requires at least: 5.9
 Tested up to: 7.2
-Stable tag: 4.17.8
+Stable tag: 4.17.9
 Requires PHP: 7.4
 License: GPLv2 or later
 
@@ -23,25 +23,10 @@ WP Simple Pay is a _standalone_ Stripe payments plugin that connects Stripe with
 
 - Integration with Stripe Checkout hosted payment forms
 - Accept credit and debit cards (Visa, Mastercard, American Express, Discover and Diners, and more) from global customers
-- Accept Alipay & WeChat Pay payments in Stripe from customers in China
-- Accept BECS Direct Debit payments in Stripe from customers in Australia
-- Accept Bizum payments in Stripe from customers in Spain
-- Accept BLIK payments in Stripe from customers in Poland
-- Accept EPS payments in Stripe from customers in Austria
+- Accept Alipay payments in Stripe from customers in China
 - Accept FPX payments in Stripe from customers in Malaysia
-- Accept Giropay payments in Stripe from customers in Germany
 - Accept iDEAL payments in Stripe from customers in The Netherlands
-- Accept MB WAY payments in Stripe from customers in Portugal
-- Accept MobilePay payments in Stripe from customers in Denmark and Finland
-- Accept Pay by Bank payments in Stripe from customers in the U.K., Finland, and Ireland
-- Accept PayNow payments in Stripe from customers in Singapore
-- Accept PayPay payments in Stripe from customers in Japan
-- Accept PIX payments in Stripe from customers in Brazil
-- Accept Przelewy24 (P24) in Stripe payments from customers in Poland
-- Accept PromptPay payments in Stripe from customers in Thailand
-- Accept Revolut Pay payments in Stripe from customers in the U.K. and Europe
-- Accept Satispay payments in Stripe from customers in Italy
-- Accept TWINT payments in Stripe from customers in Switzerland
+- Accept Przelewy24 (P24) payments in Stripe from customers in Poland
 - Custom branding on Stripe Checkout payment forms
 - Collect customer billing & shipping addresses in Stripe
 - Collect additional custom fields in Stripe Checkout
@@ -91,12 +76,6 @@ If you need more functionality for your Stripe payment forms, you can [upgrade t
 - Custom payment form fields to capture additional data
 - Mobile-optimized embedded & overlay payment forms
 - Apple Pay & Google Pay support with custom payment forms
-- Accept ACH direct debit (U.S bank accounts) in Stripe from customers in the U.S
-- Accept SEPA direct debit payments in Stripe from customers in Europe
-- Accept Bacs Direct Debit in Stripe from customers in the U.K
-- Accept Bancontact payments in Stripe from customers in Belgium
-- Accept GrabPay payments in Stripe from customers in Malaysia
-- Buy Now, Pay Later with Klarna, Afterpay/Clearpay, Zip, and Alma
 - Custom payment receipt emails with Stripe
 - Get notified when a payment or subscription renewal fails, and optionally email the customer
 - Allow users to specify the amount to pay (great for donations)
@@ -108,6 +87,33 @@ If you need more functionality for your Stripe payment forms, you can [upgrade t
 - Issue full and partial refunds without opening the Stripe Dashboard
 - Collect file uploads with your payment forms
 - See which payments are under dispute after a chargeback
+- Buy Now, Pay Later with Klarna, Afterpay/Clearpay, Affirm, Zip, and Alma
+- Accept ACH direct debit (U.S bank accounts) in Stripe from customers in the U.S
+- Accept SEPA direct debit payments in Stripe from customers in Europe
+- Accept Bacs Direct Debit in Stripe from customers in the U.K
+- Accept bank transfers in Stripe from customers in the U.S., U.K., Europe, Japan, and Mexico
+- Accept Bancontact payments in Stripe from customers in Belgium
+- Accept BECS Direct Debit payments in Stripe from customers in Australia
+- Accept Bizum payments in Stripe from customers in Spain
+- Accept BLIK payments in Stripe from customers in Poland
+- Accept Boleto payments in Stripe from customers in Brazil
+- Accept Cash App Pay payments in Stripe from customers in the U.S.
+- Accept EPS payments in Stripe from customers in Austria
+- Accept GrabPay payments in Stripe from customers in Malaysia and Singapore
+- Accept Konbini payments in Stripe from customers in Japan
+- Accept MB WAY payments in Stripe from customers in Portugal
+- Accept MobilePay payments in Stripe from customers in Denmark and Finland
+- Accept Multibanco payments in Stripe from customers in Portugal
+- Accept OXXO payments in Stripe from customers in Mexico
+- Accept Pay by Bank payments in Stripe from customers in the U.K., Finland, and Ireland
+- Accept PayNow payments in Stripe from customers in Singapore
+- Accept PayPay payments in Stripe from customers in Japan
+- Accept PIX payments in Stripe from customers in Brazil
+- Accept PromptPay payments in Stripe from customers in Thailand
+- Accept Revolut Pay payments in Stripe from customers in the U.K. and Europe
+- Accept Satispay payments in Stripe from customers in Italy
+- Accept TWINT payments in Stripe from customers in Switzerland
+- Accept WeChat Pay payments in Stripe from customers in China
 
 > **WP Simple Pay Pro - Stripe Payment Forms**
 > This plugin is the lite version of the WP Simple Pay Pro plugin that comes with many payment features including user-managed subscriptions & recurring payments, custom fields, user-entered amounts, coupon codes, tax rates, alternate payment methods, ACH, direct debit, Buy Now Pay Later and tons more. [Click here to purchase the best Stripe payment forms and Stripe payments plugin now!](https://wpsimplepay.com/?utm_source=wporg&utm_campaign=lite-plugin&utm_medium=link)
@@ -182,11 +188,11 @@ Give your U.S. customers the option to pay directly from their bank accounts wit
 
 [View our ACH debit payment template](https://wpsimplepay.com/template/ach-direct-debit-payment-form/?utm_source=wporg&utm_campaign=lite-plugin&utm_medium=link)
 
-=== 💳 Accept Klarna, Afterpay/Clearpay, Zip, and Alma Payments with Stripe ===
+=== 💳 Accept Klarna, Afterpay/Clearpay, Affirm, Zip, and Alma Payments with Stripe ===
 
 With a buy now, pay later payment method enabled, your customers get more payment flexibility, allowing them to purchase what they want now and pay over time. Your business receives the full payment upfront and is protected from fraud, while your customers pay nothing or only a portion of the total upfront without fees.
 
-Zip is available to customers in Australia and the U.S., and Alma to customers in France, Belgium, Spain, Italy, Luxembourg, and the Netherlands.
+Affirm is available to customers in the U.S. and Canada, Zip to customers in Australia and the U.S., and Alma to customers in France, Belgium, Spain, Italy, Luxembourg, and the Netherlands.
 
 [View our Klarna buy now, pay later template](https://wpsimplepay.com/template/klarna-payment-form/?utm_source=wporg&utm_campaign=lite-plugin&utm_medium=link)
 [View our Afterpay/Clearpay buy now, pay later template](https://wpsimplepay.com/template/afterpay-clearpay-payment-form/?utm_source=wporg&utm_campaign=lite-plugin&utm_medium=link)
@@ -319,20 +325,44 @@ No. WP Simple Pay is a standalone Stripe payments plugin and does not integrate 
 
 == Screenshots ==
 
-1. Payment form template selection
-2. Payment form settings: General
-3. Payment form settings: Set amount, Button text
-4. Payment form settings: Stripe Checkout options
-5. Payment form settings: Subscription options
-6. Desktop Stripe Checkout example
-7. Mobile Stripe Checkout example
-8. Payment forms listing
-9. Global payment form settings: Currency
-10. Global payment form settings: Connect with Stripe, Test mode
-11. Global payment form settings: Payment confirmation details
-12. Global payment form settings: Summary report email
+1. Launch a payment form in minutes. Start from a ready-made payment, donation or subscription button — no code required.
+2. Simple, focused form settings. Name your form and describe what customers are paying for.
+3. One-time or recurring payments. Set a fixed price, then choose a one-time payment or a recurring subscription.
+4. Collect exactly what you need. Collect shipping and billing addresses and phone numbers at checkout.
+5. Add a payment button anywhere. Drop a block or shortcode into any page or post and start accepting payments.
+6. A fast, secure checkout by Stripe. Customers pay on a Stripe-hosted page with cards, Apple Pay, Google Pay and more.
+7. Looks great on any device. Stripe Checkout is fully responsive, so customers can pay from their phone in seconds.
+8. All your payment forms in one place. Create, edit and copy shortcodes for every form from a single list.
+9. See how your payments are doing. Track gross volume and successful payments over time.
+10. Your payments, at a glance. Search, filter and review your one-time payments without leaving WordPress.
+11. Revenue right on your dashboard. Check revenue and your top-performing forms as soon as you log in.
+12. Connect to Stripe in one click. Securely connect your Stripe account and switch between test and live mode anytime.
+13. Personalized thank-you messages. Show customers the details of their payment with smart tags like name, amount and date.
+14. Payment summaries in your inbox. Get a weekly or monthly email with your payments, activity and performance.
 
 == Changelog ==
+
+= Stripe Payment Forms 4.17.9 - December 23, 2026 =
+
+* New: Boleto, OXXO, Konbini, Multibanco and Bank Transfer payment methods, with payment instructions on the confirmation page.
+* Update: New Email field option to offer Stripe Link sign-up and bank payments through Link.
+* Fix: Card-only payment forms with Stripe Link enabled no longer show a "Bank" tab.
+* Fix: The Update Payment Method page only offers Link when the payment form enables it.
+* Fix: Subscriptions bought through Stripe Checkout now appear on the Subscriptions page right away, including in Lite.
+* Fix: Stripe Checkout payments in Lite no longer stay incomplete on the Transactions page.
+* Fix: Payment forms built in Pro no longer fail to open Stripe Checkout in Lite.
+* Fix: Required fields hidden by conditional logic no longer block payment.
+* Fix: Fields that shared an ID with another field, such as the Price Selector, are listed again in conditional logic.
+* Fix: Installment plans stop at the right number of charges even if a webhook is missed.
+* Fix: Trial subscriptions are canceled when the customer's payment method can't be set up.
+* Fix: Reports and the dashboard widget now include partially and fully refunded payments.
+* Fix: The Input Background color now applies to multi-line text fields.
+* Fix: ACH, SEPA and Bacs payments made through Stripe Checkout show as Processing until they clear.
+* Fix: The webhook signing secret is no longer cleared when the webhook endpoint is updated.
+* Fix: Payment methods enabled on a form stay listed under the form builder's Popular filter.
+* Fix: Submitting a form with the Enter key from the Email field no longer fails with a missing email error.
+* Fix: The payment confirmation page no longer shows a critical error for an unknown customer or Checkout Session.
+* Fix: Resend Payment Receipt no longer reports a receipt as sent when the form or payment can't be found.
 
 = Stripe Payment Forms 4.17.8 - December 15, 2026 =
 
